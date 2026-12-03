@@ -1,16 +1,14 @@
-## Hi there 👋
+# stackLayer.dev
 
-<!--
-**stackLayerdev/stackLayerdev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Tech · AI · Engineering from scratch.**
 
-Here are some ideas to get you started:
+We build practical desktop & AI tools, break down Machine Learning & Neural Networks from zero, and share every prompt, notebook, and project file openly.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### What You’ll Find Here
+- **Custom Tools & Builds:** Practical utilities and `.exe` / desktop apps built step-by-step.
+- **ML & Neural Networks:** Clean implementations from first principles.
+- **Video Resources:** Code, prompts, and guides behind our YouTube walkthroughs.
+
+### Connect
+- 📺 **YouTube:** [stackLayer.dev](https://youtube.com/@stacklayerdev?si=AZxh1_g37tuKjMYs)
+- 💬 **Discord Community:** [Join stackLayer.dev](https://discord.gg/KAcCJ5pWS)
